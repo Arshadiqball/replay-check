@@ -1,0 +1,5 @@
+{
+  "spec": "spec nonce window 30",
+  "anchor": "nonce window",
+  "draft": "Reject a nonce window older than 30 seconds."
+}
